@@ -47,18 +47,14 @@ import image44 from "../assets/Frame47.png";
 import image45 from "../assets/Gourmet16.png";
 import image46 from "../assets/Elegantly16.png";
 
-function Home() {
+function Home({ cart, setCart }) {
   const [open, setOpen] = useState(false);
   const [meal, setMeal] = useState("breakfast");
-  const [cart, setCart] = useState([]);
   const [tab, setTab] = useState("Breakfast");
   const addToCart = (item) => setCart([...cart, item]);
 
   return (
     <>
-      <p className="fixed top-2 right-2 z-50 bg-black text-white px-3 py-1">
-        Cart:{cart.length}
-      </p>
       {/* ===== Hero ===== */}
       <div className="relative h-screen w-full overflow-hidden">
         <svg
