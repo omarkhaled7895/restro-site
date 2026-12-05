@@ -2,8 +2,8 @@ import { Link } from "react-router-dom";
 
 function Footer() {
   return (
-    <div className="bg-green-900 bg-[url('/footer-bg.png')]bg-[url('/footer-bg.png')] bg-cover bg-center px-10 pt-24 pb-8 text-white">
-      <div className="grid grid-cols-4 gap-10">
+    <div className="bg-green-900 bg-[url('/footer-bg.png')] bg-cover bg-center px-5 pt-14 pb-8 text-white md:px-10 md:pt-24">
+      <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5">
         <div className="flex flex-col gap-4">
           <p className="text-sm">Main Pages</p>
           <Link to="/" className="font-bold">
@@ -22,6 +22,7 @@ function Footer() {
             Blog
           </Link>
         </div>
+
         <div className="flex flex-col gap-4">
           <p className="text-sm">Others</p>
           <Link to="/menu/1" className="font-bold">
@@ -34,6 +35,7 @@ function Footer() {
             Make a Reservation
           </Link>
         </div>
+
         <div className="flex flex-col gap-4">
           <p className="text-sm">Others</p>
           <Link to="/menu/1" className="font-bold">
@@ -43,9 +45,10 @@ function Footer() {
             Blog Single
           </Link>
           <Link to="/reservation" className="font-bold">
-            Make a Reservation{" "}
+            Make a Reservation
           </Link>
         </div>
+
         <div className="flex flex-col gap-4">
           <p className="text-sm">Opening hours</p>
           <Link to="" className="font-bold">
@@ -58,6 +61,7 @@ function Footer() {
             Sat to Sun: 12 PM – 7 PM
           </Link>
         </div>
+
         <div className="flex flex-col gap-4">
           <p className="text-sm">Contact us</p>
           <Link to="" className="font-bold">
@@ -71,28 +75,31 @@ function Footer() {
           </Link>
         </div>
       </div>
-      <div className="mt-20 flex items-center justify-between">
-        <div className="flex gap-3">
+
+      <div className="mt-12 flex flex-col gap-6 md:mt-20 md:flex-row md:items-center md:justify-between">
+        <div className="flex w-full flex-col gap-3 sm:flex-row md:w-auto">
           <input
             type="email"
             placeholder="Enter Email Address"
-            className="w-72 bg-white/10 px-5 py-3 font-bold placeholder-white outline-none"
+            className="w-full bg-white/10 px-5 py-3 font-bold placeholder-white outline-none sm:w-72"
           />
-          <Link to="/" className="bg-[#c9a24d] px-6 py-3 font-bold">
+          <Link to="/" className="bg-[#c9a24d] px-6 py-3 text-center font-bold">
             Subscribe
           </Link>
         </div>
-        <div className="flex gap-4 text-sm">
+
+        <div className="flex flex-wrap items-center gap-4 text-sm">
           <span>Socials :</span>
-          <Link to="/" className="font-bold ">
+          <Link to="/" className="font-bold">
             Facebook
           </Link>
-          <Link to="/" className="font-bold ">
+          <Link to="/" className="font-bold">
             Instagram
           </Link>
         </div>
       </div>
-      <div className="mt-12 flex items-center justify-between font-bold ">
+
+      <div className="mt-8 flex flex-col gap-2 text-sm font-bold md:mt-12 md:flex-row md:items-center md:justify-between md:text-base">
         <div>© 2026 Copyright - Restro</div>
         <div>All rights reserved.</div>
       </div>

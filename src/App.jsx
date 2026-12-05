@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -12,12 +13,14 @@ import NotFound from "./pages/NotFound";
 import About from "./pages/About";
 
 function App() {
+  const [cart, setCart] = useState([]);
+
   return (
     <>
-      <Navbar />
+      <Navbar cart={cart} />
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/menu" element={<Menu />} />
+        <Route path="/" element={<Home cart={cart} setCart={setCart} />} />
+        <Route path="/menu" element={<Menu cart={cart} setCart={setCart} />} />
         <Route path="/menu/:id" element={<MenuSingle />} />
         <Route path="/reservation" element={<Reservation />} />
         <Route path="/contact" element={<Contact />} />
